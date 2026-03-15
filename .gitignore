@@ -13,3 +13,5 @@ Thumbs.db
 # Misc
 .env
 .env.*
+
+*.egg-info/

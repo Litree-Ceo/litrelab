@@ -23,11 +23,6 @@ services:
     environment:
       - NODE_ENV=development
     restart: unless-stopped
-    ports:
-      - "4321:4321"
-    environment:
-      - NODE_ENV=development
-    restart: unless-stopped
 
 networks:
   default:

@@ -9,5 +9,27 @@
 			"problemMatcher": [],
 			"group": "build"
 		}
+		{
+			"label": "Start Frontend (Astro)",
+			"type": "shell",
+			"command": "pnpm dev",
+			"options": {
+				"cwd": "${workspaceFolder}/litreelab-studio"
+			},
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Open My Site",
+			"type": "shell",
+			"command": "start http://localhost:4321",
+			"problemMatcher": []
+		},
+		{
+			"label": "Deploy (Docker Compose)",
+			"type": "shell",
+			"command": "docker-compose up --build",
+			"problemMatcher": []
+		}
 	]
 }
